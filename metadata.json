@@ -1,0 +1,6 @@
+{
+  "name": "Nailed by Aicha",
+  "description": "Boutique private home nail salon in Canley Heights, Sydney. High-quality acrylics, Gel-X, and BIAB builder gel in a serene, one-on-one studio with Pinterest-core aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

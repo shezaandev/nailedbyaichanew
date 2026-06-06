@@ -1,0 +1,132 @@
+<!-- 
+  FAVICON: Replace public/images/favicon.jpg with the actual logo image (square, min 64x64px)
+  OG IMAGE: Replace public/images/og-image.jpg with a 1200x630px branded image
+  Both files must stay at these exact paths — all meta tags reference them here
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ===================== PRIMARY SEO ===================== -->
+    <title>Nailed by Aicha | Home Nail Studio in Canley Heights, Sydney</title>
+    <meta
+      name="description"
+      content="Nailed by Aicha — a private home nail studio in Canley Heights, Sydney. Specialising in acrylic, gel extensions, and BIAB. One client at a time. Book your set today."
+    />
+    <meta
+      name="keywords"
+      content="nail salon canley heights, home nail studio sydney, acrylic nails sydney, gel nails canley heights, BIAB nails sydney, nail artist sydney, nailed by aicha, nail extensions sydney southwest"
+    />
+    <meta name="author" content="Nailed by Aicha" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://nailedbyaicha.vercel.app" />
+
+    <!-- ===================== FAVICON ===================== -->
+    <link rel="icon" type="image/jpg" href="/images/favicon.jpg" />
+    <link rel="apple-touch-icon" href="/images/favicon.jpg" />
+
+    <!-- ===================== OPEN GRAPH (Facebook, WhatsApp, LinkedIn) ===================== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Nailed by Aicha" />
+    <meta
+      property="og:title"
+      content="Nailed by Aicha | Home Nail Studio in Canley Heights, Sydney"
+    />
+    <meta
+      property="og:description"
+      content="A private home nail studio in Canley Heights, Sydney. Acrylic, gel extensions, and BIAB — one client at a time. Book your set with Aicha today."
+    />
+    <meta property="og:url" content="https://nailedbyaicha.vercel.app" />
+    <meta property="og:image" content="https://nailedbyaicha.vercel.app/images/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://nailedbyaicha.vercel.app/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Nailed by Aicha — Home Nail Studio in Canley Heights, Sydney" />
+    <meta property="og:locale" content="en_AU" />
+
+    <!-- ===================== TWITTER / X CARD ===================== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Nailed by Aicha | Home Nail Studio in Canley Heights, Sydney"
+    />
+    <meta
+      name="twitter:description"
+      content="A private home nail studio in Canley Heights, Sydney. Acrylic, gel extensions, and BIAB — one client at a time."
+    />
+    <meta name="twitter:image" content="https://nailedbyaicha.vercel.app/images/og-image.jpg" />
+    <meta name="twitter:image:alt" content="Nailed by Aicha — Home Nail Studio in Canley Heights, Sydney" />
+
+    <!-- ===================== GEO & LOCAL SEO ===================== -->
+    <meta name="geo.region" content="AU-NSW" />
+    <meta name="geo.placename" content="Canley Heights, Sydney" />
+    <meta name="geo.position" content="-33.8956;150.9269" />
+    <meta name="ICBM" content="-33.8956, 150.9269" />
+
+    <!-- ===================== STRUCTURED DATA (Google Rich Results) ===================== -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Nailed by Aicha",
+        "description": "Private home nail studio in Canley Heights, Sydney specialising in acrylic, gel extensions, and BIAB nails.",
+        "url": "https://nailedbyaicha.vercel.app",
+        "telephone": "",
+        "image": "https://nailedbyaicha.vercel.app/images/og-image.jpg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "50 Earl Street",
+          "addressLocality": "Canley Heights",
+          "addressRegion": "NSW",
+          "postalCode": "2166",
+          "addressCountry": "AU"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -33.8956,
+          "longitude": 150.9269
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:00",
+            "closes": "17:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Wednesday",
+            "opens": "09:00",
+            "closes": "15:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/nailedbyaicha_",
+          "https://www.tiktok.com/@nailedbyaicha_"
+        ],
+        "priceRange": "A$45 – A$100",
+        "hasMap": "https://maps.google.com/?q=50+Earl+Street+Canley+Heights+NSW+2166"
+      }
+    </script>
+
+    <!-- ===================== FONTS ===================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ===================== THEME ===================== -->
+    <meta name="theme-color" content="#C9848D" />
+    <meta name="msapplication-TileColor" content="#C9848D" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
