@@ -165,19 +165,12 @@ export default function Hero({ onBookClick, onSeeServicesClick }: HeroProps) {
                 referrerPolicy="no-referrer"
                 className="absolute inset-0 w-full h-full object-cover"
               />
-              
+
               {/* Subtle background overlay to ensure contrast and depth */}
               <div className="absolute inset-0 bg-black/5 z-10" />
 
               {/* Center text badge */}
-              <div
-                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white rounded-full px-4 py-2 shadow-md z-20 text-center transition-opacity duration-300 hover:opacity-0 cursor-default select-none whitespace-nowrap"
-              >
-                {/* Remove this badge once real photos are added */}
-                <span className="font-sans text-[11px] font-semibold text-charcoal tracking-[0.08em] uppercase">
-                  YOUR DREAM SET HERE
-                </span>
-              </div>
+
             </div>
 
             {/* Floating polaroid card */}
